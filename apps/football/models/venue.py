@@ -2,7 +2,6 @@ from django.db import models
 from apps.core.base_models import ActiveModel
 from apps.organizations.models import Organization
 
-
 class Venue(ActiveModel):
     organization = models.ForeignKey(Organization,on_delete=models.CASCADE,related_name="venues",)
     name = models.CharField(max_length=150)

@@ -1,3 +1,6 @@
+# apps/football/models/player_profile.py
+
+
 from django.db import models
 from apps.core.base_models import ActiveModel
 from apps.core.choices import FootChoices

@@ -1,3 +1,5 @@
+#apps/football/models/contract.py
+
 from django.db import models
 
 from apps.core.base_models import ActiveModel

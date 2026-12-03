@@ -6,6 +6,10 @@ import { getMe, logout } from "./api/auth";
 import "./style.css";
 
 import DashboardHome from "./pages/DashboardHome";
+import Teams from "./pages/Teams";
+import Players from "./pages/Players";
+
+import PlayerProfile from "./pages/PlayerProfile";
 
 function Dashboard({ user, onLogout }) {
   const links = [
@@ -35,8 +39,9 @@ function Dashboard({ user, onLogout }) {
         <Routes>
           <Route path="/" element={<DashboardHome user={user} />} />
           <Route path="/organizations" element={<ResourcePage type="organizations" />} />
-          <Route path="/teams" element={<ResourcePage type="teams" />} />
-          <Route path="/players" element={<ResourcePage type="players" />} />
+          <Route path="/teams" element={<Teams user={user} />} />
+          <Route path="/players" element={<Players user={user} />} />
+          <Route path="/players/:id" element={<PlayerProfile />} />
           <Route path="/matches" element={<ResourcePage type="matches" />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

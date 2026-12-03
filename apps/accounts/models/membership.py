@@ -1,3 +1,5 @@
+#apps/accounts/models/membership.py
+
 from django.db import models
 from django.conf import settings
 from apps.core.base_models import ActiveModel

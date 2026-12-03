@@ -1,5 +1,6 @@
-from django.db import models
+# apps/football/models/player_position.py
 
+from django.db import models
 from apps.core.base_models import ActiveModel
 from apps.reference.models.position import Position
 from .player_profile import PlayerProfile

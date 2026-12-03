@@ -1,3 +1,4 @@
+# apps/football/models/teams.py
 from django.db import models
 from apps.core.base_models import ActiveModel
 from apps.organizations.models import Organization

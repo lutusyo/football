@@ -70,7 +70,4 @@ class TeamCompetitionEntry(ActiveModel):
         ]
 
     def __str__(self):
-        return (
-            f"{self.team} | "
-            f"{self.competition_season}"
-        )
+        return ( f"{self.team} | " f"{self.competition_season}" )

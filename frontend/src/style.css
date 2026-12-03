@@ -25,3 +25,54 @@ th { background: #eaf0f6; }
   .content { padding: 14px; }
   .topbar { flex-wrap: wrap; }
 }
+
+
+
+
+.team-form {
+  max-width: 650px;
+  display: grid;
+  gap: 10px;
+  padding: 22px;
+  margin: 24px 0;
+  background: white;
+  border-radius: 8px;
+}
+.team-form h2 { margin-top: 0; }
+.team-form input, .team-form select, .search-input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font: inherit;
+}
+.team-form button {
+  padding: 12px;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  background: #2563eb;
+  cursor: pointer;
+}
+.team-form button:disabled { opacity: 0.6; cursor: wait; }
+.search-input { margin: 12px 0 18px; max-width: 400px; }
+
+
+
+
+.player-profile { max-width: 1200px; margin: 20px auto; }
+.profile-header { display: flex; align-items: center; gap: 25px; margin: 25px 0; padding: 25px; background: white; border-radius: 12px; }
+.profile-photo, .profile-photo-placeholder { width: 150px; height: 150px; object-fit: cover; border-radius: 12px; }
+.profile-photo-placeholder { display: grid; place-items: center; background: #eee; color: #666; }
+.profile-details { background: white; padding: 25px; border-radius: 12px; }
+.profile-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.profile-item { display: flex; flex-direction: column; gap: 6px; padding: 12px; background: #f7f8fa; border-radius: 8px; }
+.profile-item span { color: #777; font-size: 13px; }
+.profile-item strong { color: #222; font-size: 15px; }
+@media (max-width: 700px) {
+  .profile-header { flex-direction: column; align-items: flex-start; }
+  .profile-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 450px) {
+  .profile-grid { grid-template-columns: 1fr; }
+}

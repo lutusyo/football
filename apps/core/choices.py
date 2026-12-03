@@ -1,3 +1,5 @@
+# apps/core/choices.py
+
 from django.db import models
 
 class GenderChoices(models.TextChoices):
@@ -55,6 +57,14 @@ class RegistrationStatusChoices(models.TextChoices):
     INJURED = "INJURED", "Injured"
     SUSPENDED = "SUSPENDED", "Suspended"
     RELEASED = "RELEASED", "Released"
+
+
+class MatchAgreementStatusChoices(models.TextChoices):
+    PROPOSED = "PROPOSED", "Proposed"
+    COUNTER_PROPOSED = "COUNTER_PROPOSED", "Counter Proposed"
+    ACCEPTED = "ACCEPTED", "Accepted"
+    DECLINED = "DECLINED", "Declined"
+    WITHDRAWN = "WITHDRAWN", "Withdrawn"
 
 class MatchStatusChoices(models.TextChoices):
     SCHEDULED = "SCHEDULED", "Scheduled"

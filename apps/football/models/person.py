@@ -1,3 +1,5 @@
+# apps/football/models/person.py
+
 from django.db import models
 from apps.core.base_models import ActiveModel
 from apps.core.choices import GenderChoices

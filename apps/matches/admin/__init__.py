@@ -1,2 +1,4 @@
 from .match_lineup_admin import MatchLineupAdmin
 from .match_appearance_admin import MatchAppearanceAdmin
+
+from .match_proposal_history_admin import MatchProposalHistoryAdmin

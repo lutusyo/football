@@ -36,7 +36,7 @@ DEBUG = os.getenv("DEBUG", "False").lower() == "true"
 
 ALLOWED_HOSTS = [
     host.strip()
-    for host in os.getenv("ALLOWED_HOSTS", "localhost,127.0.0.1").split(",")
+    for host in os.getenv("ALLOWED_HOSTS", '.devtunnels.ms').split(",")   #,"localhost,127.0.0.1"
     if host.strip()
 ]
 
@@ -162,6 +162,10 @@ USE_TZ = True
 
 STATIC_URL = "/static_football/"
 STATIC_ROOT = "/home/azamxwhg/public_html/static_football/"
+
+# Media files (player photos and uploads)
+MEDIA_URL = "/media/"
+MEDIA_ROOT = BASE_DIR / "media"
 
 
 STORAGES = {

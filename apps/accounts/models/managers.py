@@ -1,5 +1,6 @@
-from django.contrib.auth.base_user import BaseUserManager
+# apps/accounts/models/managers.py
 
+from django.contrib.auth.base_user import BaseUserManager
 
 
 class UserManager(BaseUserManager):
