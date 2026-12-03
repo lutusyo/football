@@ -10,6 +10,10 @@ ALLOWED_HOSTS = config(
     cast=lambda value: [host.strip() for host in value.split(",") if host.strip()]
 )
 
+CORS_ALLOWED_ORIGINS = [
+    "https://azamfcdata.com",
+]
+
 CSRF_TRUSTED_ORIGINS = config(
     "CSRF_TRUSTED_ORIGINS",
     default="",
